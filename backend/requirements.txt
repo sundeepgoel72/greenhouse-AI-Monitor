@@ -7,5 +7,5 @@ httpx==0.28.1
 opencv-python-headless==4.10.0.84
 numpy==2.2.1
 paho-mqtt==2.1.0
-python-multipart==0.0.20
+python-multipart==0.0.31
 pytest==8.3.4
